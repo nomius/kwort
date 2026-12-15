@@ -2,8 +2,8 @@
 
 ## Install: mesa-libclc
 
- * This is required for GALLIUM drivers: iris, llvmpipe and softpipe
- * Also required for VULKAN intel driver
+* This is required for GALLIUM drivers: iris, llvmpipe and softpipe
+* Also required for VULKAN intel driver
 
 *This is now a base dependency as of November 1st, 2026*
 
@@ -50,16 +50,16 @@ EOF
 
 ### Installation
 
- * base libva: `libva`
- * Intel GPUs: `intel-media-driver` (and `gmmlib` as a dependency) or `libva-intel-driver`.
+* base libva: `libva`
+* Intel GPUs: `intel-media-driver` (and `gmmlib` as a dependency) or `libva-intel-driver`.
   * You probably want to use `intel-media-driver` as it provides iHD driver over the old i965. Use only i965 (`libva-intel-driver`) if your video card is one of the below:
-   * Pre-Core Series (GMA). Intel GMA X4500HD and G45 Express chipsets.
-   * 1st Generation (Westmere / Clarkdale / Arrandale). Original Intel HD Graphics (2010 Core i3/i5/i7 series).
-   * 2nd Generation (Sandy Bridge). Intel HD Graphics 2000 and 3000.
-   * 3rd Generation (Ivy Bridge). Intel HD Graphics 2500 and 4000.
-   * 4th Generation (Haswell). Intel HD Graphics 4200, 4400, 4600, 5000, Iris 5100, and Iris Pro 5200.
- * AMD Radeon GPUs: Is provided through Mesa driver provided Gallium.
- * Nvidia GPUs: Nvidia is supported by the `xorg-xf86-video-nouveau` driver provided by Gallium. nvidia driver + nvidia-vaapi-driver (https://github.com/elFarto/nvidia-vaapi-driver/) is good if you're OK with the propietary driver and willing to build yourself.
+  * Pre-Core Series (GMA). Intel GMA X4500HD and G45 Express chipsets.
+  * 1st Generation (Westmere / Clarkdale / Arrandale). Original Intel HD Graphics (2010 Core i3/i5/i7 series).
+  * 2nd Generation (Sandy Bridge). Intel HD Graphics 2000 and 3000.
+  * 3rd Generation (Ivy Bridge). Intel HD Graphics 2500 and 4000.
+  * 4th Generation (Haswell). Intel HD Graphics 4200, 4400, 4600, 5000, Iris 5100, and Iris Pro 5200.
+* AMD Radeon GPUs: Is provided through Mesa driver provided Gallium.
+* Nvidia GPUs: Nvidia is supported by the `xorg-xf86-video-nouveau` driver provided by Gallium. nvidia driver + nvidia-vaapi-driver (https://github.com/elFarto/nvidia-vaapi-driver/) is good if you're OK with the propietary driver and willing to build yourself.
 
 ### Browser configuration:
 
